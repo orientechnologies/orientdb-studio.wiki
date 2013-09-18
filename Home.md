@@ -5,10 +5,10 @@ OrientDB Studio
 * [[Install]]
 * [[Home Page]]
 * [[Query]]
+* [[Edit record]]
 * [[Schema]]
 * [[Class]]
 * [[Functions]]
-* [[Edit]]
 * [[UML]]
 * [[Defragmentation]]
 
