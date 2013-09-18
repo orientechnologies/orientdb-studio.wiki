@@ -8,7 +8,7 @@ To execute the query press the **EXECUTE** button or don't move your hands from 
 
 ![Query result](http://www.orientdb.org/images/studio/browse-result.png)
 
-By clicking the table row you go in [[record edit]](Edit record) mode.
+By clicking the table row you go in [record edit](Edit record) mode.
 
 ## Look at the JSON output
 
