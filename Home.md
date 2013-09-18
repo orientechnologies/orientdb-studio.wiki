@@ -1,6 +1,6 @@
 OrientDB Studio 
 
-![Home Page](http://www.orientdb.org/images/studio/homepage.png)
+![Preview](http://www.orientdb.org/images/studio/edit-record.png)
 
 * [[Install]]
 * [[Home Page]]
