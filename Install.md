@@ -1,4 +1,4 @@
-## Users
+### For users
 #### OrientDB v1.6 or major
 
 Copy the **studio.jar** file inside the directory "plugins" in OrientDB Server.
@@ -7,9 +7,9 @@ Copy the **studio.jar** file inside the directory "plugins" in OrientDB Server.
 
 Unpack the **studio.jar** file inside the directory "www/studio" in OrientDB Server. If you want also to keep the previous version of studio, rename the existent "www/studio" directory in some other like "www/studioprev".
 
-## Developers
+### For Developers
 
-### Quick Start
+#### Quick Start
 
 0. Install [Node.js](http://nodejs.org/) and NPM 
 
