@@ -41,7 +41,7 @@ Unpack the **studio.jar** file inside the directory "www/studio" in OrientDB Ser
 	$ grunt server
     ```
 
-6. If you want to create a dist, just type`:
+6. If you want to create a distribution to install under OrientDB Server ('plugins' directory), just type:
 
     ```bash
 	$ grunt build
