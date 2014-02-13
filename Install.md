@@ -41,6 +41,8 @@ Unpack the **studio.jar** file inside the directory "www/studio" in OrientDB Ser
 	$ grunt server
     ```
 
+   If you're using Studio bundled in OrientDB connect with the browser to: `http://localhost:2480/studio/index.html`
+
 6. If you want to create a distribution to install under OrientDB Server ('plugins' directory), just type:
 
     ```bash
