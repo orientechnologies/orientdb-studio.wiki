@@ -1,5 +1,5 @@
 <p align="center">
-[[Home]] - [OrientDB Engine](https://github.com/orientechnologies/orientdb/wiki) - [Professional Support](http://orientechnologies.com/support.htm) - [Courses](http://orientechnologies.com/training.htm) - [Team](https://github.com/orientechnologies/orientdb/wiki/Team)</p>
+<a href="https://github.com/orientechnologies/orientdb-studio/wiki">Home</a> - <a href="https://github.com/orientechnologies/orientdb/wiki">OrientDB Engine</a> - <a href="http://orientechnologies.com/support.htm">Professional Support</a> - <a href="http://orientechnologies.com/training.htm">Courses</a> - <a href="https://github.com/orientechnologies/orientdb/wiki/Team">Team</a></p>
 <p align="center">Copyright (C) Orient Technologies LTD - All rights reserved.</p>
 <script>
   (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
