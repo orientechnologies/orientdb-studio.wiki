@@ -1,4 +1,4 @@
-## Execute a query
+# Execute a query
 
 Studio supports auto recognizing of the language you're between those supported: [SQL](https://github.com/orientechnologies/orientdb/wiki/SQL) and [Gremlin](https://github.com/orientechnologies/orientdb/wiki/Gremlin). While writing use the auto-complete feature by pressing CTRL + SPACE.
 
