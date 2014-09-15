@@ -1,6 +1,6 @@
 This is the new Studio Web Tool! If you was looking for the previous one go to [Old Studio](https://github.com/orientechnologies/orientdb/wiki/OrientDB-Studio).
 
-![](images/warning.png)
+![](wiki/images/warning.png)
 
 * [[Install]]
 * [[Home Page]]
