@@ -10,6 +10,6 @@ By clicking the table row you go in [record edit](Edit record) mode.
 
 ## Look at the JSON output
 
-Studio speaks with OrientDB Server using [HTTP/RESt+JSON protocol](https://github.com/orientechnologies/orientdb/wiki/OrientDB-REST). To see the output in JSON format press the **Output** tab.
+Studio speaks with OrientDB Server using [HTTP/RESt+JSON protocol](https://github.com/orientechnologies/orientdb/wiki/OrientDB-REST). To see the output in JSON format press the **RAW** tab.
 
-![Query result](http://www.orientdb.org/images/studio/browse-result-output.png)
+![Query result](images/resultRaw.png)
