@@ -1,4 +1,4 @@
-# Studio
+# Studio Login
 
-![Home Page](http://www.orientdb.org/images/studio/homepage.png)
+![Home Page](images/login.png)
 
