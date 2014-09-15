@@ -2,7 +2,7 @@
 
 Studio supports auto recognizing of the language you're between those supported: [SQL](https://github.com/orientechnologies/orientdb/wiki/SQL) and [Gremlin](https://github.com/orientechnologies/orientdb/wiki/Gremlin). While writing use the auto-complete feature by pressing CTRL + SPACE.
 
-To execute the query press the **EXECUTE** button or don't move your hands from the keyboard by pressing CTRL + ENTER combination.
+To execute the query press the **Run** button or don't move your hands from the keyboard by pressing CTRL + ENTER combination.
 
 ![Query result](images/browse.png)
 
