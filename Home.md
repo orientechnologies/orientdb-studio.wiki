@@ -1,4 +1,4 @@
-This is the new Studio Web Tool! If you was looking for the previous one go to [Old Studio](https://github.com/orientechnologies/orientdb/wiki/OrientDB-Studio).
+This is the new OrientDB Studio 2.0! 
 
 ![](wiki/images/login.png)
 
@@ -12,4 +12,4 @@ This is the new Studio Web Tool! If you was looking for the previous one go to [
 * [[UML]]
 * [[Defragmentation]]
 
-Copyright (C) 2009 - 2013 - Orient Technologies LTD - All rights reserved.
+Copyright (C) 2009 - 2015 - Orient Technologies LTD - All rights reserved.
