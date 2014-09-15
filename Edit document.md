@@ -1,3 +1,3 @@
 # Edit Document
 
-![Edit record](images/editDocument.png)
+![Edit Document](images/editDocument.png)
