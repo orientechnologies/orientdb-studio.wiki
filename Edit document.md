@@ -1,3 +1,3 @@
-# Edit record
+# Edit Document
 
-![Edit record](http://www.orientdb.org/images/studio/edit-record.png)
+![Edit Document](images/editDocument.png)
