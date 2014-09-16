@@ -18,6 +18,10 @@ Other shortcut are available in the query editor:
 
 By clicking any @rid value in the result set, you will go into [document edit](Edit Document) mode if the record is a Document, otherwise you will go into [vertex edit](Edit Vertex).
 
+You can add to bookmarks your queries by clicking to the star icon in the results set or in the editor.
+To browse bookmarked queries click to **Bookmarks** button, studio will open the bookmarks list on the left, where you can edit/delete or rerun queries.
+
+![Bookmarks](images/bookmarks.png)
 ## Look at the JSON output
 
 Studio speaks with OrientDB Server using [HTTP/RESt+JSON protocol](https://github.com/orientechnologies/orientdb/wiki/OrientDB-REST). To see the output in JSON format, press the **RAW** tab.
