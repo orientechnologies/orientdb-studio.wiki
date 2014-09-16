@@ -12,7 +12,7 @@ Other shortcut are available in the query editor:
 * **Ctrl/Cmd + /** to toggle a comment
 
 > **Note:**
-> If you have multiple queries on the editor you can select a single query with text selection and execute > it with **Ctrl + Return** or the **Run** button
+> If you have multiple queries in the editor you can select a single query with text selection and execute it with **Ctrl + Return** or the **Run** button
 
 ![Query result](images/browse.png)
 
