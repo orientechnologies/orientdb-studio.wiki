@@ -54,7 +54,17 @@ $ORIENTDB_HOME/config/orientdb-server-config.xml file:
   <user name="root" password="pwd" resources="*" />
 </users>
 ```
+Once created Studio will automatically login into the new database.
 
 ## Import a public database
 
+Studio 2.0 allows you to import databases from a public repository.
+These databases contains public data and bookmarked queries that and will help you to start
+playing with OrientDB and OrientDB SQL. The classic bundle database 'GratefulDeadConcerts' will be moved to this public repository.
+
 ![Home Page](images/importPublic.png)
+
+To install a public database you will need the Server Credentials
+and then click to the download button of the database that you are interested
+in. Then Studio will download it and install into your $ORIENTDB_HOME/databases directory.
+Once finished studio will automatically login into the new installed database.
