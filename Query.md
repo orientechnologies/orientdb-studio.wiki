@@ -1,12 +1,22 @@
 # Execute a query
 
-Studio supports auto recognization of the language you're using: between those supported: [SQL](https://github.com/orientechnologies/orientdb/wiki/SQL) and [Gremlin](https://github.com/orientechnologies/orientdb/wiki/Gremlin). While writing, use the auto-complete feature by pressing CTRL + SPACE.
+Studio supports auto recognition of the language you're using: between those supported: [SQL](https://github.com/orientechnologies/orientdb/wiki/SQL) and [Gremlin](https://github.com/orientechnologies/orientdb/wiki/Gremlin). 
+While writing, use the auto-complete feature by pressing Ctrl + Space.
 
-To execute the query, press the **Run** button or use the keyboard by pressing the CTRL + ENTER keys.
+Other shortcut are available in the query editor:
+
+* **Ctrl + Return** to execute the query or just click the **Run** button
+* **Ctrl/Cmd + Z** to undo changes
+* **Ctrl/Cmd + Shift** + Z  to redo changes
+* **Ctrl/Cmd + F** to search in the editor
+* **Ctrl/Cmd + /** to toggle a comment
+
+> **Note:**
+> If you have multiple queries on the editor you can select a single query with text selection and execute > it with **Ctrl + Return** or the **Run** button
 
 ![Query result](images/browse.png)
 
-By clicking the @rid value in the result set, you will go into [document edit](Edit Document) mode if the record is a Document, otherwise you will go into [vertex edit](Edit Vertex).
+By clicking any @rid value in the result set, you will go into [document edit](Edit Document) mode if the record is a Document, otherwise you will go into [vertex edit](Edit Vertex).
 
 ## Look at the JSON output
 
