@@ -27,6 +27,8 @@ To browse bookmarked queries click to **Bookmarks** button, studio will open the
 Studio saves the executed queries in the Local Storage of the browser, you can configure from the query settings how many queries studio will keep in history. 
 You can also search a previously executed query, delete all the queries from the history or delete a single query.
 
+From Studio 2.0 you can send the result set of a query to the [Graph Editor](Graph Editor) by clicking to the circle icon in the result set actions, so you can visualize your data in a graph way.
+
 ## Look at the JSON output
 
 Studio speaks with OrientDB Server using [HTTP/RESt+JSON protocol](https://github.com/orientechnologies/orientdb/wiki/OrientDB-REST). To see the output in JSON format, press the **RAW** tab.
