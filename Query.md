@@ -6,7 +6,7 @@ To execute the query, press the **Run** button or use the keyboard by pressing t
 
 ![Query result](images/browse.png)
 
-By clicking the table row, you will go into [record edit](Edit record) mode.
+By clicking the @rid value in the result set, you will go into [document edit](Edit Document) mode if the record is a Document, otherwise you will go into [vertex edit](Edit Vertex).
 
 ## Look at the JSON output
 
