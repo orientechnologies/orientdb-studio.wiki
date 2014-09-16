@@ -1,11 +1,11 @@
 ### For users
-#### OrientDB v1.6 or major
+#### OrientDB v1.6 or higher
 
-Copy the **studio.jar** file inside the directory "plugins" in OrientDB Server.
+Copy the **studio.jar** file to the directory "plugins" on the OrientDB Server.
 
 #### OrientDB v1.4 - v1.5
 
-Unpack the **studio.jar** file inside the directory "www/studio" in OrientDB Server. If you want also to keep the previous version of studio, rename the existent "www/studio" directory in some other like "www/studioprev".
+Unpack the **studio.jar** file to the directory "www/studio" on the OrientDB Server. If you want to keep the previous version of studio, then rename the existing "www/studio" directory ex. "www/studioprev".
 
 ### For Developers
 
@@ -32,7 +32,7 @@ Unpack the **studio.jar** file inside the directory "www/studio" in OrientDB Ser
     $ bower install
     ```
 
-4. Start OrientDB server.
+4. Start the OrientDB server.
 
 
 5. Start the server grunt and your browser will be opened at `http://localhost:9000`:
@@ -41,9 +41,9 @@ Unpack the **studio.jar** file inside the directory "www/studio" in OrientDB Ser
 	$ grunt server
     ```
 
-   If you're using Studio bundled in OrientDB connect with the browser to: `http://localhost:2480/studio/index.html`
+   If you're using Studio bundled in OrientDB, connect with your browser to: `http://localhost:2480/studio/index.html`
 
-6. If you want to create a distribution to install under OrientDB Server ('plugins' directory), just type:
+6. If you want to create a distribution to install under the OrientDB Server ('plugins' directory), just type:
 
     ```bash
 	$ grunt build
