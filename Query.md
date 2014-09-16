@@ -21,7 +21,12 @@ By clicking any @rid value in the result set, you will go into [document edit](E
 You can add to bookmarks your queries by clicking to the star icon in the results set or in the editor.
 To browse bookmarked queries click to **Bookmarks** button, studio will open the bookmarks list on the left, where you can edit/delete or rerun queries.
 
+
 ![Bookmarks](images/bookmarks.png)
+
+Studio saves the queries history in the Local Storage of the browser, you can configure from the query settings how many queries studio will keep in history. 
+You can also search a previously executed query, delete all the queries from the history or delete a single query.
+
 ## Look at the JSON output
 
 Studio speaks with OrientDB Server using [HTTP/RESt+JSON protocol](https://github.com/orientechnologies/orientdb/wiki/OrientDB-REST). To see the output in JSON format, press the **RAW** tab.
