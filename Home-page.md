@@ -35,10 +35,25 @@ $ORIENTDB_HOME/config/orientdb-server-config.xml file:
 ```
 ## Create a new database
 
+To create a new database click "New DB" button in the Home Page 
+
 ![Home Page](images/newDb.png)
 
+Some information are needed to create a new database:
 
+* Name of the database
+* Type of the database (Document/Graph)
+* Storage type (plocal/memory)
+* Server user
+* Server password 
 
+You can find the server credentials in 
+$ORIENTDB_HOME/config/orientdb-server-config.xml file:
+```
+<users>
+  <user name="root" password="pwd" resources="*" />
+</users>
+```
 
 ## Import a public database
 
