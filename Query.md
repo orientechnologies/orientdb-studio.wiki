@@ -24,7 +24,7 @@ To browse bookmarked queries click to **Bookmarks** button, studio will open the
 
 ![Bookmarks](images/bookmarks.png)
 
-Studio saves the queries history in the Local Storage of the browser, you can configure from the query settings how many queries studio will keep in history. 
+Studio saves the executed queries in the Local Storage of the browser, you can configure from the query settings how many queries studio will keep in history. 
 You can also search a previously executed query, delete all the queries from the history or delete a single query.
 
 ## Look at the JSON output
