@@ -10,7 +10,7 @@ From here you can :
 * Drop an existing database
 * Create a new database
 * Import a public database
-* Go to the []
+* Go to the [[Server Management]]
 
 
 ## Connect to an existing database
