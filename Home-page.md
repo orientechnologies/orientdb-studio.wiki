@@ -67,4 +67,4 @@ playing with OrientDB and OrientDB SQL. The classic bundle database 'GratefulDea
 To install a public database you will need the Server Credentials
 and then click to the download button of the database that you are interested
 in. Then Studio will download it and install into your $ORIENTDB_HOME/databases directory.
-Once finished studio will automatically login into the new installed database.
+Once finished Studio will automatically login into the new installed database.
