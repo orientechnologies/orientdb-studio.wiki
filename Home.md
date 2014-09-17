@@ -5,11 +5,11 @@ This is the new OrientDB Studio 2.0!
 * [[Install]]
 * [[Home Page]]
 * [[Query]]
-* [[Edit record]]
+* [[Edit Document]]
+* [[Edit Vertex]]
 * [[Schema]]
 * [[Class]]
 * [[Functions]]
-* [[UML]]
-* [[Defragmentation]]
+
 
 Copyright (C) 2009 - 2015 - Orient Technologies LTD - All rights reserved.
