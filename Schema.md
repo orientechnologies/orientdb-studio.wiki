@@ -31,6 +31,7 @@ Here you can find more information about [Classes]()
 ## View all indexes
 
 When you want to have an overview of all indexes created in your database 
-just click the "All indexes" button in the Schema UI and 
+just click the **All indexes** button in the Schema UI and 
 you will have a quick access to some information about indexes (name, type, properties..etc) and you can drop or rebuild them from here
+
 ![newClass](images/indexes.png)
