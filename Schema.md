@@ -10,7 +10,7 @@ Here you can :
 * Create a new Class
 * Rename/Drop a Class
 * Change the [cluster selection]() for a Class 
-* [Edit](Class) a class 
+* [Edit](Class) a class  by clicking on a class row in the table
 * View all indexes created
 
 
