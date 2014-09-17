@@ -33,11 +33,15 @@ This operation is done in two steps.
 
 
 
-The first step you have to choose the class for the new Vertex
+The first step you have to choose the class for the new Vertex and then click **Next**
 
-[AddVertex1](images/addVertex1.png)
+![AddVertex1](images/addVertex1.png)
 
-In the second step you have to insert the field values of the new Vertex. You can also add custom fields
+In the second step you have to insert the fields values of the new Vertex. 
+You can also add custom fields
+
+![AddVertex2](images/addVertex2.png)
+
 ## Delete Vertices
 
 ## Remove Vertices from Canvas
