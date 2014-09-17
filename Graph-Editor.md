@@ -6,3 +6,20 @@ but you can also interact with the graph and modify it.
 To populate the graph area just type a query in the query editor or use the functionality **Send To Graph** from the [Browse UI](Query)
 
 ![GraphEditor](images/GraphEditor.png)
+
+
+Supported operations in the Graph Editor are:
+
+* Add Vertices
+* Save the Graph Rendering Configuration
+* Clear the Graph Rendering Canvas
+* Delete Vertices
+* Remove Vertices from Canvas
+* Edit Vertices
+* Inspect Vertices
+* Change the Rendering Configuration of Vertices
+* Navigating Relationships
+* Create Edges between Vertices
+* Delete Edges between Vertices
+* Inspect Edges
+* Edit Edges
