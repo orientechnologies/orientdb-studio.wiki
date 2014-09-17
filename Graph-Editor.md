@@ -35,7 +35,7 @@ This operation is done in two steps.
 
 The first step you have to choose the class for the new Vertex
 
- ![GraphEditor](images/addVertex1.png)
+[AddVertex1](images/addVertex1.png)
 
 In the second step you have to insert the field values of the new Vertex. You can also add custom fields
 ## Delete Vertices
