@@ -27,6 +27,17 @@ Supported operations in the Graph Editor are:
 
 ## Add Vertices
 
+To add a new Vertex in your Graph Database and in the Graph Canvas area you have to press the button
+**Add Vertex**.
+This operation is done in two steps.
+
+
+
+The first step you have to choose the class for the new Vertex
+
+ ![GraphEditor](images/addVertex1.png)
+
+In the second step you have to insert the field values of the new Vertex. You can also add custom fields
 ## Delete Vertices
 
 ## Remove Vertices from Canvas
