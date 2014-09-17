@@ -6,9 +6,21 @@ Although OrientDB can work in schema-less mode, it also supports Schema. To know
 
 Here you can :
 
-* Browse all the classes of your database
-* Create a new class
-* Rename/Drop a class
-* Change the [cluster selection]() for a class 
+* Browse all the Classes of your database
+* Create a new Class
+* Rename/Drop a Class
+* Change the [cluster selection]() for a Class 
 * [Edit](Class) a class 
 * View all indexes created
+
+
+
+## Create a new Class
+
+
+![newClass](images/newClass.png)
+
+## View all indexes
+
+
+![newClass](images/indexes.png)
