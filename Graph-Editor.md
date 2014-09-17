@@ -35,12 +35,12 @@ This operation is done in two steps.
 
 The first step you have to choose the class for the new Vertex and then click **Next**
 
-![AddVertex1](images/addVertex1.png)
+![AddVertex1](images/AddVertex1.png)
 
-In the second step you have to insert the fields values of the new Vertex. 
-You can also add custom fields
+In the second step you have to insert the fields values of the new vertex, you can also add custom fields as OrientDB supports Schema-Less mode. To make the new vertex persistent click to **Save changes** and the 
+vertex will be saved into the database and added to the canvas area
 
-![AddVertex2](images/addVertex2.png)
+![AddVertex2](images/AddVertex2.png)
 
 ## Delete Vertices
 
