@@ -11,3 +11,4 @@ Here you can :
 * Rename/Drop a class
 * Change the [cluster selection]() for a class 
 * [Edit](Class) a class 
+* View all indexes created
