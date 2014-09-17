@@ -23,3 +23,26 @@ Supported operations in the Graph Editor are:
 * Delete Edges between Vertices
 * Inspect Edges
 * Edit Edges
+
+
+## Add Vertices
+
+## Delete Vertices
+
+## Remove Vertices from Canvas
+
+## Edit Vertices
+
+## Inspect Vertices
+
+## Change the Rendering Configuration of Vertices
+
+## Navigating Relationships
+
+## Create Edges between Vertices
+
+## Delete Edges between Vertices
+
+## Inspect Edges
+
+## Edit Edges
