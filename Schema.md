@@ -1,6 +1,6 @@
 # Schema Manager
 
-Although OrientDB can work in schema-less mode, it also supports Schema. To know more about schema in OrientDB go [here]()
+Although OrientDB can work in schema-less mode, it also supports Schema. To know more about schema in OrientDB go [here](../orientdb.wiki/Schema.md)
 
 ![Schema](images/schema.png)
 
