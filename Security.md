@@ -6,7 +6,17 @@ For a detailed description about Security in OrientDB visit [here](../orientdb.w
 
 ## Users
 
+Here you can manage the database users:
+
+* Add User
+* Delete User
+* Edit User
+
 ![Home Page](images/users.png)
+
+### Add User
+
+![New User](images/newUser.png)
 
 
 ## Roles
