@@ -44,4 +44,11 @@ such as name, parent role, mode and then save to add the new role to the databas
 
 ### Add Rule to a Role
 
+To add a new security rule for the selected role just click the *Add Rule* button.
+This will ask you the string of the resource that you want to secure. For a list of 
+available resources visit the official documentation [here](../orientdb.wiki/Security.html#resources)
+
+Then you can configure the permission (CRUD) to the newly created resource.
+
+
 ![New User](images/newRule.png)
