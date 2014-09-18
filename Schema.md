@@ -9,7 +9,7 @@ Here you can :
 * Browse all the Classes of your database
 * Create a new Class
 * Rename/Drop a Class
-* Change the [cluster selection]() for a Class 
+* Change the [cluster selection](../orientdb.wiki/SQL-Alter-Class.html) for a Class 
 * [Edit](Class.md) a class  by clicking on a class row in the table
 * View all indexes created
 
@@ -25,7 +25,7 @@ Some information are needed for the new class.
 * Alias (Optional)
 * Abstract 
 
-Here you can find more information about [Classes]()
+Here you can find more information about [Classes](../orientdb.wiki/Schema.html#class)
 ![newClass](images/newClass.png)
 
 ## View all indexes
