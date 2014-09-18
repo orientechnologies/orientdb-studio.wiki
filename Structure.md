@@ -1,1 +1,3 @@
-Structure
+#Structure
+
+[Structure](images/structure.png)
