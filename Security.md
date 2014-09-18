@@ -21,4 +21,19 @@ Here you can manage the database users:
 
 ## Roles
 
+Here you can manage the database roles:
+
+* Add Role
+* Delete Role
+* Edit Role
+
 ![Home Page](images/roles.png)
+
+
+### Add Role
+
+![New User](images/newRole.png)
+
+### Add Rule to a Role
+
+![New User](images/newRule.png)
