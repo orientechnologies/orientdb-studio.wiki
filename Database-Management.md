@@ -8,3 +8,8 @@
 ##Configuration
 
 ![Configuration](images/configuration.png)
+
+
+##Export
+
+![Export](images/import-export.png)
