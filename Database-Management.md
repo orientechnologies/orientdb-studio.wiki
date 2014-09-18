@@ -1,7 +1,9 @@
 #Database Management
 
 
+#Structure
 
+![Structure](images/structure.png)
 
 ##Configuration
 
