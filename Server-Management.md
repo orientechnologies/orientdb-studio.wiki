@@ -7,7 +7,7 @@
 
 ##Configuration
 
-![Configuration](images/serverConfiguration.png)
+![Configuration](images/serverConfig.png)
 
 ## Storage
 
