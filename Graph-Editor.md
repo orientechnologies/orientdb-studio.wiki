@@ -31,8 +31,6 @@ To add a new Vertex in your Graph Database and in the Graph Canvas area you have
 **Add Vertex**.
 This operation is done in two steps.
 
-
-
 The first step you have to choose the class for the new Vertex and then click **Next**
 
 ![AddVertex1](images/AddVertex1.png)
@@ -44,9 +42,15 @@ vertex will be saved into the database and added to the canvas area
 
 ## Delete Vertices
 
+Open the circular menu by clicking on the Vertex that you want to delete, open the sub-menu by passing hover the mouse to the **...** (more) menu entry and then click the trash icon.
+
 ## Remove Vertices from Canvas
 
+Open the circular menu , open the sub-menu by passing hover the mouse to the **...** (more) menu entry and then click the **eraser** icon.
+
 ## Edit Vertices
+
+Open the circular menu and then click to the **edit** icon, Studio will open a popup where you can edit the vertex properties.
 
 ## Inspect Vertices
 
