@@ -8,13 +8,14 @@ For a detailed description about Security in OrientDB visit [here](../orientdb.w
 
 Here you can manage the database users:
 
-* Add User
-* Delete User
+* Search Users
+* Add Users
+* Delete Users
 * Edit User: roles can be edited in-line, for name, status and password click the **Edit** button
 
 ![Home Page](images/users.png)
 
-### Add User
+### Add Users
 
 To add a new User click the **Add User** button, fill information about the new user
 such as name, password, status, roles and then save to add the new user to the database. 
@@ -26,6 +27,7 @@ such as name, password, status, roles and then save to add the new user to the d
 
 Here you can manage the database roles:
 
+* Search Role
 * Add Role
 * Delete Role
 * Edit Role
@@ -35,8 +37,10 @@ Here you can manage the database roles:
 
 ### Add Role
 
+To add a new User click the **Add Role** button, fill information about the new role
+such as name, parent role, mode and then save to add the new role to the database.
 
-![New User](images/newRole.png)
+![New Role](images/newRole.png)
 
 ### Add Rule to a Role
 
