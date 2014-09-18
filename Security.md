@@ -10,7 +10,7 @@ Here you can manage the database users:
 
 * Add User
 * Delete User
-* Edit User. Roles can be edited in-line, for name, status and password click the **Edit** button
+* Edit User: roles can be edited in-line, for name, status and password click the **Edit** button
 
 ![Home Page](images/users.png)
 
