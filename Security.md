@@ -1,6 +1,6 @@
 #Security
 
-Studio 2.0 provides a new Security Management. Here you can manage Users and Roles.
+Studio 2.0 provides a new Security Management. Here you can manage Users and Roles in a graphical way.
 For a detailed description on Security in OrientDB visit [here](../orientdb.wiki/Security.md)
 
 
