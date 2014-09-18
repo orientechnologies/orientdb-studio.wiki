@@ -1,7 +1,7 @@
 #Security
 
-Studio 2.0 includes new Security Management. Here you can manage Users and Roles in a graphical way.
-For a detailed description about Security in OrientDB, visit [here](../orientdb.wiki/Security.md)
+Studio 2.0 includes the new Security Management where you can manage Users and Roles in a graphical way.
+For detailed information about Security in OrientDB, visit [here](../orientdb.wiki/Security.md)
 
 ## Users
 
@@ -36,7 +36,7 @@ Here you can manage the database roles:
 
 ### Add Role
 
-To add a new User, click the **Add Role** button, complete the information about the new role
+To add a new User, click the **Add Role** button, complete the information for the new role
 (name, parent role, mode) and then save to add the new role to the database.
 
 ![New Role](images/newRole.png)
