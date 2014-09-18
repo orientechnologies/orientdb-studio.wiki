@@ -16,6 +16,9 @@ Here you can manage the database users:
 
 ### Add User
 
+To add a new User click the **Add User** button, fill information about the new user
+such as name, password, status, roles and then save to add the new user to the database. 
+
 ![New User](images/newUser.png)
 
 
@@ -31,6 +34,7 @@ Here you can manage the database roles:
 
 
 ### Add Role
+
 
 ![New User](images/newRole.png)
 
