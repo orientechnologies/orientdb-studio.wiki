@@ -42,11 +42,11 @@ vertex will be saved into the database and added to the canvas area
 
 ## Delete Vertices
 
-Open the circular menu by clicking on the Vertex that you want to delete, open the sub-menu by passing hover the mouse to the **...** (more) menu entry and then click the trash icon.
+Open the circular menu by clicking on the Vertex that you want to delete, open the sub-menu by passing hover the mouse to the menu entry more (**...**) and then click the trash icon.
 
 ## Remove Vertices from Canvas
 
-Open the circular menu , open the sub-menu by passing hover the mouse to the **...** (more) menu entry and then click the **eraser** icon.
+Open the circular menu , open the sub-menu by passing hover the mouse to the menu entry more (**...**) and then click the **eraser** icon.
 
 ## Edit Vertices
 
@@ -54,7 +54,13 @@ Open the circular menu and then click to the **edit** icon, Studio will open a p
 
 ## Inspect Vertices
 
+If you want to take a quick look to the Vertex property, click to the **eye** icon.
+
+![Property](images/Property.png)
+
 ## Change the Rendering Configuration of Vertices
+
+![Settings](images/Settings.png)
 
 ## Navigating Relationships
 
