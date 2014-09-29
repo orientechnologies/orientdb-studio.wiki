@@ -1,5 +1,15 @@
 # Studio Home page
 
+OrientDB Studio is a plugin that comes in bundle with the OrientDB distribution. 
+Studio is a web interface for the administration of OrientDB.
+
+If you run OrientDB in your machine the web interface can be accessed via the URL:
+
+```
+http://localhost:2480
+```
+
+
 This is the new Studio 2.0 Homepage. 
 
 ![Home Page](images/login.png)
