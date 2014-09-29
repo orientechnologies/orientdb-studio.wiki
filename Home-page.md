@@ -1,7 +1,6 @@
 # Studio Home page
 
-OrientDB Studio is a plugin that comes in bundle with the OrientDB distribution. 
-Studio is a web interface for the administration of OrientDB.
+Studio is a web interface for the administration of OrientDB that comes in bundle with the OrientDB distribution. 
 
 If you run OrientDB in your machine the web interface can be accessed via the URL:
 
